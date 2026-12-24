@@ -1,0 +1,11 @@
+
+{
+  "validLogin": {
+    "email": "super@gmail.com",
+    "password": "super"
+  },
+  "invalidLogin": {
+    "email": "super33@gmail.com",
+    "password": "supe33r"
+  }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HR API Test Suite">
+    <test name="Login Tests">
+        <classes>
+            <class name="Login"/>
+        </classes>
+    </test>
+    <test name="Register Tests">
+        <classes>
+            <class name="Register"/>
+        </classes>
+    </test>
+    <test name="Departments Tests">
+        <classes>
+            <class name="Departments"/>
+        </classes>
+    </test>
+    <test name="Users Tests">
+        <classes>
+            <class name="Users"/>
+        </classes>
+    </test>
+    <test name="Employee Tests">
+        <classes>
+            <class name="Employee"/>
+        </classes>
+    </test>
+    <test name="Attendance Tests">
+        <classes>
+            <class name="Attendence"/>
+        </classes>
+    </test>
+</suite>
